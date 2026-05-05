@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+</head>
+<body class="container mt-4">
+
+<h2>Dashboard</h2>
+
+<h4>Tổng doanh thu: <span th:text="${revenue}"></span></h4>
+
+<table class="table">
+    <tr>
+        <th>Sản phẩm</th>
+        <th>Số lượng bán</th>
+    </tr>
+
+    <tr th:each="t : ${top}">
+        <td th:text="${t[0]}"></td>
+        <td th:text="${t[1]}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

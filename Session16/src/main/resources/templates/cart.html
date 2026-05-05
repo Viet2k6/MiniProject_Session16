@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+</head>
+<body class="container mt-4">
+
+<h2>Giỏ hàng</h2>
+
+<form action="/checkout" method="post">
+    <input name="name" placeholder="Tên khách" class="form-control mb-2">
+    <button class="btn btn-success">Thanh toán</button>
+</form>
+
+<form action="/cart/clear" method="post" class="mt-2">
+    <button class="btn btn-danger">Xóa giỏ</button>
+</form>
+
+<a href="/">Quay lại</a>
+
+</body>
+</html>
